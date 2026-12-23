@@ -1,16 +1,25 @@
-## Hi there 👋
+[![Евгений Фёдоров — ЕФ / Black & Orange](ef-github-banner.png)](https://evalcom.ru/)
 
-<!--
-**EvgeneySolovyoff/EvgeneySolovyoff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Преподаватель информатики · Разработчик · Радиолюбитель**
 
-Here are some ideas to get you started:
+Объединяю образование, программирование, звук и радиотехнологии. Создаю инструменты для обучения и экспериментирую с открытым ПО.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ▪ Проекты
+
+**[OpenWebRX+ Custom](https://github.com/evgeney-j/openwebrx-plus-custom)** — доработки интерфейса и радиоприёмника OpenWebRX+: RIG, AirMap, расписания и обработка звука.
+
+[Открыть WEB-SDR →](https://sdr.evalcom.ru/)
+
+## ▪ Направления
+
+| 01 · Образование | 02 · Код | 03 · Звук и эфир |
+| :--- | :--- | :--- |
+| Информатика, цифровые инструменты, учебные материалы | Веб-разработка, автоматизация, открытое ПО | Электронная музыка, SDR, цифровая радиосвязь |
+
+## ▪ В сети
+
+[**EVALCOM.RU**](https://evalcom.ru/) · [Сайт преподавателя](https://e-fedorov.ru/) · [Telegram](https://t.me/evgeney_j) · [Брендбук ЕФ (PDF)](https://evalcom.ru/brandbook/EF-Brandbook.pdf)
+
+---
+
+ЕФ / BLACK & ORANGE · **Создавать и исследовать.**
